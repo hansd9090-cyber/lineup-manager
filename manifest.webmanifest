@@ -1,0 +1,13 @@
+{
+  "name": "라인업 — 프로 매니저",
+  "short_name": "라인업",
+  "description": "LoL 리그 감독 시뮬레이터",
+  "lang": "ko-KR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e13",
+  "theme_color": "#0b0e13",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
